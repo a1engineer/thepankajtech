@@ -1,0 +1,6 @@
+plugins { id "com.android.application"; id "kotlin-android"; id "dev.flutter.flutter-gradle-plugin" }
+
+android { namespace = "com.example.paisa_planner"; compileSdk = flutter.compileSdkVersion
+    defaultConfig { applicationId = "com.example.paisa_planner"; minSdk = 23; targetSdk = flutter.targetSdkVersion; versionCode = flutter.versionCode; versionName = flutter.versionName }
+}
+flutter { source = "../.." }
